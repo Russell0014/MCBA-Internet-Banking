@@ -1,0 +1,106 @@
+[
+  {
+    "CustomerID": 2100,
+    "Name": "Matthew Bolger",
+    "Address": "123 Fake Street",
+    "City": "Melbourne",
+    "PostCode": "3000",
+    "Login": {
+      "LoginID": "12345678",
+      "PasswordHash": "Rfc2898DeriveBytes$50000$MrW2CQoJvjPMlynGLkGFrg==$x8iV0TiDbEXndl0Fg8V3Rw91j5f5nztWK1zu7eQa0EE="
+    },
+    "Accounts": [
+      {
+        "AccountNumber": 4100,
+        "CustomerID": 2100,
+        "AccountType": "Savings",
+        "Balance": 100.0,
+        "Transactions": [
+          {
+            "TransactionType": "Deposit",
+            "Amount": 100.0,
+            "Comment": "Opening balance",
+            "TransactionTimeUtc": "2025-01-02T20:00:00"
+          }
+        ]
+      },
+      {
+        "AccountNumber": 4101,
+        "CustomerID": 2100,
+        "AccountType": "Checking",
+        "Balance": 900.0,
+        "Transactions": [
+          {
+            "TransactionType": "Deposit",
+            "Amount": 600.0,
+            "Comment": "First deposit",
+            "TransactionTimeUtc": "2025-01-02T20:30:00"
+          },
+          {
+            "TransactionType": "Deposit",
+            "Amount": 300.0,
+            "Comment": "Second deposit",
+            "TransactionTimeUtc": "2025-01-02T20:45:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "CustomerID": 2200,
+    "Name": "Rodney Cocker",
+    "Address": "456 Real Road",
+    "City": "Melbourne",
+    "PostCode": "3005",
+    "Login": {
+      "LoginID": "38074569",
+      "PasswordHash": "Rfc2898DeriveBytes$50000$fB5lteA+LLB0mKVz9EBA7A==$Tx0nX8aJjBU/mS2ssFIMs3m7vaiyitRmBRvBAYWauw="
+    },
+    "Accounts": [
+      {
+        "AccountNumber": 4200,
+        "CustomerID": 2200,
+        "AccountType": "Savings",
+        "Balance": 500.95,
+        "Transactions": [
+          {
+            "TransactionType": "Deposit",
+            "Amount": 500.0,
+            "Comment": "Deposited $500",
+            "TransactionTimeUtc": "2025-01-02T21:00:00"
+          },
+          {
+            "TransactionType": "Deposit",
+            "Amount": 0.95,
+            "Comment": "Deposited $0.95",
+            "TransactionTimeUtc": "2025-01-02T21:15:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "CustomerID": 2300,
+    "Name": "Shekhar Kalra",
+    "Login": {
+      "LoginID": "17963428",
+      "PasswordHash": "Rfc2898DeriveBytes$50000$jDBijGZNWLh+0MOXnp68Yw==$4bQ9SJGtRQJolToCjFTPsVzRtH8QQUpEsioJ6Y3ewN4="
+    },
+    "Accounts": [
+      {
+        "AccountNumber": 4300,
+        "CustomerID": 2300,
+        "AccountType": "Checking",
+        "Balance": 1250.5,
+        "Transactions": [
+          {
+            "TransactionType": "Deposit",
+            "Amount": 1250.5,
+            "Comment": null,
+            "TransactionTimeUtc": "2025-01-02T22:00:00"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -10,7 +10,7 @@ public class SeedData
 {
     public static void Initialize(IServiceProvider serviceProvider)
     {
-        const string url = "https://coreteaching01.csit.rmit.edu.au/~e103884/wdt/services/customers/";
+        const string url = "https://gist.githubusercontent.com/Russell0014/b812bc1a8d4e4d03bc196b8236f105fd/raw/dd415fa76b8937df8a8c5736ca25594f97e75692/seeddata.json";
         var context = serviceProvider.GetRequiredService<DatabaseContext>();
 
         using var client = new HttpClient();
@@ -29,17 +29,17 @@ public class SeedData
 
         // Sets TransactionType to Deposit and calculates balances
         foreach (var customer in customers)
-        foreach (var account in customer.Accounts)
-        {
-            decimal balance = 0;
-            foreach (var transaction in account.Transactions)
+            foreach (var account in customer.Accounts)
             {
-                transaction.TransactionType = TransactionType.Deposit;
-                balance += transaction.Amount;
-            }
+                decimal balance = 0;
+                foreach (var transaction in account.Transactions)
+                {
+                    transaction.TransactionType = TransactionType.Deposit;
+                    balance += transaction.Amount;
+                }
 
-            account.Balance = balance;
-        }
+                account.Balance = balance;
+            }
 
         // Adds to db context
         foreach (var customer in customers) context.Customers.Add(customer);

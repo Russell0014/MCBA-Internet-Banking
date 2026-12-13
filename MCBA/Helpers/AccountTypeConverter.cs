@@ -11,8 +11,8 @@ public class AccountTypeConverter : JsonConverter<AccountType>
         var value = reader.Value?.ToString();
         return value switch
         {
-            "S" => AccountType.Savings,
-            "C" => AccountType.Checking,
+            "Savings" => AccountType.Savings,
+            "Checking" => AccountType.Checking,
             _ => throw new JsonSerializationException($"Unknown AccountType value: {value}")
         };
     }
